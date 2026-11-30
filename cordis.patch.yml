@@ -12,7 +12,9 @@
       config:
         enabled: true
         role: host
-        serverUrl: https://dsh.r2049.cn
+        # Local-LAN deployment: the self-hosted server in apps/server on this
+        # machine. Override in a profile patch if the LAN address changes.
+        serverUrl: http://192.168.1.111:18770
         codex:
           enabled: true
           binary: codex
